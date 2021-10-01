@@ -35,3 +35,7 @@ Luego aplica los impuestos y consigue el precio final del juego.
 Habra actualizaciones en los impuestos.
 
 Ademas se implementaran nuevas tiendas y funciones en el futuro
+
+## **🧡 Donaciones**
+
+Cualquier donación para insentivar el desarrollo final del proyecto sera bienvenida mediante mi perfil de cafecito
