@@ -1,6 +1,6 @@
 ## La calculadora online que nos muestra el precio final (con impuestos incluidos) de las principales tiendas de videjuegos.
 
-### ![](https://raw.githubusercontent.com/IvanMass99/Calculadora-Gamer/main/Imagenes/Banner%20github.png)
+![](https://github.com/IvanMass99/Calculadora-Gamer/blob/bbda1b2d618fedf9f1f310c5a5af712950ccc353/Imagenes/banner.png)
 
 ## **🔹 Estado del proyecto: Beta**
 
