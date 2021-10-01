@@ -1,10 +1,12 @@
-## La calculadora online que nos muestra el precio final (con impuestos incluidos) de las principales tiendas de videjuegos.
+## La calculadora que te muestra el precio final con impuestos incluidos de las principales tiendas de videjuegos.
 
 ![](https://github.com/IvanMass99/Calculadora-Gamer/blob/bbda1b2d618fedf9f1f310c5a5af712950ccc353/Imagenes/banner.png)
 
 ## **🔹 Estado del proyecto: Beta**
 
-Aun el proyecto no esta en su etapa final. Por lo cual, surgiran cambios a lo largo de los proximos meses.
+## El proyecto aun no esta en su etapa final. Por lo cual, surgiran cambios a lo largo de los proximos meses.
+
+## Probar [Calculadora Gamer](https://ivanmass99.github.io/Calculadora-Gamer/)
 
 ## **🛒 Tiendas disponibles:**
 - Play Station Store 
